@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+setup.cfg
+src/rei/__init__.py
+src/rei/compute.py
+src/rei/data.py
+src/rei/index.py
+src/rei/normalize.py
+src/rei/utils.py
+src/retained_earnings_index.egg-info/PKG-INFO
+src/retained_earnings_index.egg-info/SOURCES.txt
+src/retained_earnings_index.egg-info/dependency_links.txt
+src/retained_earnings_index.egg-info/requires.txt
+src/retained_earnings_index.egg-info/top_level.txt
+tests/test_index.py

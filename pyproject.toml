@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retained-earnings-index"
+version = "0.1.0"
+description = "A deterministic retained earnings index engine."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Brian C. Sullivan" }
+]
+
+dependencies = [
+    "pandas>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/retained-earnings-index"
